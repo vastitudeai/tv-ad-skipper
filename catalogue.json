@@ -1,0 +1,16 @@
+{
+  "catalogueVersion": 1,
+  "name": "TV ad skipper",
+  "owner": "vastitudeai",
+  "extensions": [
+    {
+      "id": "vastitudeai.tv-ad-skipper",
+      "source": {
+        "url": "https://github.com/vastitudeai/tv-ad-skipper.git",
+        "ref": "main",
+        "path": "extension"
+      },
+      "releases": []
+    }
+  ]
+}
